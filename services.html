@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services | SAMRUDDHI architect & interior</title>
+  <meta name="description" content="SAMRUDDHI architect & interior - Specialized architectural services including Residential Design, Interior Styling, Vastu Consultation, 3D Visualization, and Space Planning. Based in Surat, Gujarat.">
+  
+  <!-- Open Graph / Social Tags -->
+  <meta property="og:title" content="Services | SAMRUDDHI architect & interior">
+  <meta property="og:description" content="Specialized architectural services including Residential Design, Interior Styling, Vastu Consultation, 3D Visualization, and Space Planning.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://samruddhi-architect-interior/services.html">
+  <meta property="og:site_name" content="SAMRUDDHI architect & interior">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Plus+Jakarta+Sans:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            primary: '#1F2937',
+            secondary: '#6B7280',
+            accent: '#F97316',
+            surface: '#F8FAFC',
+            ink: '#0F172A',
+          },
+          fontFamily: {
+            heading: ['Fraunces', 'serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+</head>
+<body class="overflow-x-hidden">
+
+  <!-- ========================= STICKY HEADER ========================= -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/50">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <!-- Brand Mark + Name -->
+      <div class="flex items-center gap-3">
+        <!-- Inline SVG Brand Mark -->
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" class="text-primary">
+          <rect x="6" y="6" width="20" height="20" rx="4"/>
+          <rect x="6" y="22" width="20" height="20" rx="4"/>
+          <path d="M6 12h20M12 6v20"/>
+        </svg>
+        <span class="text-primary text-lg font-heading font-semibold">SAMRUDDHI architect &amp; interior</span>
+      </div>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden md:flex items-center gap-8">
+        <a href="index.html" class="text-secondary hover:text-primary transition-colors">Home</a>
+        <a href="about.html" class="text-secondary hover:text-primary transition-colors">About</a>
+        <a href="services.html" class="text-primary border-b-2 border-primary">Services</a>
+        <a href="reviews.html" class="text-secondary hover:text-primary transition-colors">Reviews</a>
+        <a href="contact.html" class="text-secondary hover:text-primary transition-colors">Contact</a>
+      </nav>
+
+      <!-- Right CTA Buttons -->
+      <div class="flex items-center gap-3">
+        <a href="tel:090339 77149" class="inline-flex items-center px-4 py-2 border border-accent text-accent text-sm font-medium rounded-full hover:bg-accent/10 transition-all">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2 19.91 19.91 0 0 1 2 4.23a19.79 19.79 0 0 1-3.07 8.66 2 2 0 0 1-2.11 2.12l-1.21 1.21a4.5 4.5 0 0 0 0 6.34 4.5 4.5 0 0 0 6.34 0 4.5 4.5 0 0 0 6.34-6.34l1.21-1.21a2 2 0 0 1 2.12 2.12v3"/>
+          </svg>
+          Call Now
+        </a>
+        <a href="contact.html" class="inline-flex items-center px-4 py-2 bg-accent text-white text-sm font-medium rounded-full hover:bg-orange-600 transition-all">
+          Book Visit
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================= MOBILE DRAWER ========================= -->
+  <div class="mobile-drawer fixed inset-0 z-40 bg-white hidden opacity-0 transition-opacity" id="mobileDrawer">
+    <div class="flex flex-col h-full p-6 pt-20 gap-4">
+      <a href="index.html" class="text-primary text-lg font-heading font-semibold block mb-4">SAMRUDDHI architect &amp; interior</a>
+      <nav class="flex flex-col gap-3">
+        <a href="index.html" class="hover:text-accent transition-colors">Home</a>
+        <a href="about.html" class="hover:text-accent transition-colors">About</a>
+        <a href="services.html" class="text-accent font-medium">Services</a>
+        <a href="reviews.html" class="hover:text-accent transition-colors">Reviews</a>
+        <a href="contact.html" class="hover:text-accent transition-colors">Contact</a>
+      </nav>
+      <div class="mt-auto flex flex-col gap-2">
+        <a href="tel:090339 77149" class="hover:text-accent transition-colors text-sm">Call Now: 090339 77149</a>
+        <a href="contact.html" class="hover:text-accent transition-colors text-sm">Book Visit</a>
+      </div>
+    </div>
+    <div class="mobile-overlay fixed inset-0 z-30 bg-black/40 hidden opacity-0 transition-opacity" id="mobileOverlay"></div>
+  </div>
+
+  <!-- ========================= HERO SECTION ========================= -->
+  <section class="pt-32 pb-16 md:pt-48 md:pb-24">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <p class="text-accent text-sm font-medium uppercase tracking-wider mb-4">Our Services</p>
+          <h1 class="text-5xl md:text-6xl lg:text-7xl font-heading font-black leading-tight mb-6 text-primary">
+            Specialized Architectural<br>
+            <span class="text-accent">Services</span>
+          </h1>
+          <p class="text-secondary text-lg leading-relaxed mb-8 max-w-xl">
+            Designing spaces that elevate your lifestyle. We offer end-to-end architectural and interior solutions tailored to your vision and lifestyle.
+          </p>
+          <div class="flex flex-wrap gap-3">
+            <a href="contact.html" class="inline-flex items-center px-6 py-3 bg-accent text-white text-sm font-medium rounded-full hover:bg-orange-600 transition-all">
+              Get Started
+              <svg class="ml-2 w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="relative">
+          <!-- Service Icon Illustration -->
+          <div class="absolute -inset-4 rounded-3xl bg-gradient-to-br from-primary/5 to-surface opacity-80 blur-2xl"></div>
+          <svg width="280" height="280" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" class="mx-auto">
+            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/>
+            <polyline points="9 22 9 12 15 12 15 22"/>
+            <line x1="10" y1="11" x2="10" y2="17"/>
+            <line x1="14" y1="11" x2="14" y2="17"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= CATEGORIZED SERVICE CARDS ========================= -->
+  <section class="py-24 md:py-32 bg-surface">
+    <div class="max-w-7xl mx-auto px-6">
+      <p class="text-accent text-sm font-medium uppercase tracking-wider mb-12">Our Specialized Offerings</p>
+      
+      <div " grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Residential Design -->
+        <div class="group rounded-2xl bg-white shadow-slate-900/5 p-6 hover:shadow-lg transition-shadow">
+          <div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center mb-5 group-hover:bg-primary/20 transition-colors">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/>
+              <polyline points="9 22 9 12 15 12 15 22"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-heading font-semibold text-primary mb-2">Residential Design</h3>
+          <p class="text-secondary text-sm mb-4">Custom home designs tailored to your family's needs.</p>
+          <p class="text-slate-600 text-sm leading-relaxed">Spaces that reflect your unique lifestyle and increase property value.</p>
+          <a href="contact.html" class="mt-4 inline-flex items-center px-4 py-2 bg-primary text-white text-sm font-medium rounded-full hover:bg-slate-900/80 transition-all">
+            Book This Service
+          </a>
+        </div>
+
+        <!-- Interior Styling -->
+        <div class="group rounded-2xl bg-white shadow-slate-900/5 p-6 hover:shadow-lg transition-shadow">
+          <div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center mb-5 group-hover:bg-primary/20 transition-colors">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+              <line x1="16" y1="2" x2="16" y2="6"/>
+              <line x1="8" y1="2" x2="8" y2="6"/>
+              <line x1="3" y1="10" x2="21" y2="10"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-heading font-semibold text-primary mb-2">Interior Styling</h3>
+          <p class="text-secondary text-sm mb-4">End-to-end execution of functional and aesthetic interiors.</p>
+          <p class="text-slate-600 text-sm leading-relaxed">Seamless coordination from concept to finished living spaces.</p>
+          <a href="contact.html" class="mt-4 inline-flex items-center px-4 py-2 bg-primary text-white text-sm font-medium rounded-full hover:bg-slate-900/80 transition-all">
+            Book This Service
+          </a>
+        </div>
+
+        <!-- Vastu Consultation -->
+        <div class="group rounded-2xl bg-white shadow-slate-900/5 p-6 hover:shadow-lg transition-shadow">
+          <div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center mb-5 group-hover:bg-primary/20 transition-colors">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <circle cx="12" cy="12" r="10"/>
+              <line x1="2" y1="12" x2="22" y2="12"/>
+              <path d="M12 2a10 10 0 1 0 10 10A10.011 10.011 0 0 0 12 2Z"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-heading font-semibold text-primary mb-2">Vastu Consultation</h3>
+          <p class="text-secondary text-sm mb-4">Aligning designs with traditional Vastu principles for harmony.</p>
+          <p class="text-slate-600 text-sm leading-relaxed">Balanced energy flow and well-being for occupants.</p>
+          <a href="contact.html" class="mt-4 inline-flex items-center px-4 py-2 bg-primary text-white text-sm font-medium rounded-full hover:bg-slate-900/80 transition-all">
+            Book This Service
+          </a>
+        </div>
+
+        <!-- 3D Visualization -->
+        <div class="group rounded-2xl bg-white shadow-slate-900/5 p-6 hover:shadow-lg transition-shadow">
+          <div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center mb-5 group-hover:bg-primary/20 transition-colors">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+              <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+              <line x1="12" y1="2" x2="12" y2="15"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-heading font-semibold text-primary mb-2">3D Visualization</h3>
+          <p class="text-secondary text-sm mb-4">Photorealistic renderings to visualize your project before construction.</p>
+          <p class="text-slate-600 text-sm leading-relaxed">Informed decisions and reduced costly changes during build.</p>
+          <a href="contact.html" class="mt-4 inline-flex items-center px-4 py-2 bg-primary text-white text-sm font-medium rounded-full hover:bg-slate-900/80 transition-all">
+            Book This Service
+          </a>
+        </div>
+
+        <!-- Space Planning -->
+        <div class="group rounded-2xl bg-white shadow-slate-900/5 p-6 hover:shadow-lg transition-shadow">
+          <div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center mb-5 group-hover:bg-primary/20 transition-colors">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+              <line x1="3" y1="9" x2="21" y2="9"/>
+              <line x1="9" y1="3" x2="9" y2="21"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-heading font-semibold text-primary mb-2">Space Planning</h3>
+          <p class="text-secondary text-sm mb-4">Optimizing layouts for flow, function, and maximum utility.</p>
+          <p class="text-slate-600 text-sm leading-relaxed">Smart use of every square foot for enhanced daily living.</p>
+          <a href="contact.html" class="mt-4 inline-flex items-center px-4 py-2 bg-primary text-white text-sm font-medium rounded-full hover:bg-slate-900/80 transition-all">
+            Book This Service
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= 3-STEP PROCESS ========================= -->
+  <section class="py-24 md:py-32">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid md:grid-cols-3 gap-10 items-center">
+        <!-- Step 1 -->
+        <div class="text-center group">
+          <div class="w-14 h-14 mx-auto mb-4 rounded-full bg-primary flex items-center justify-center group-hover:bg-accent/10 transition-colors">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2 19.91 19.91 0 0 1 2 4.23a19.79 19.79 0 0 1-3.07 8.66 2 2 0 0 1-2.11 2.12l-1.21 1.21a4.5 4.5 0 0 0 0 6.34 4.5 4.5 0 0 0 6.34 0 4.5 4.5 0 0 0 6.34-6.34l1.21-1.21a2 2 0 0 1 2.12 2.12v3"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-heading font-semibold text-primary mb-2">Reach Out / Book</h3>
+          <p class="text-secondary text-sm">Share your requirements and schedule a consultation at your convenience.</p>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="text-center group">
+          <div class="w-14 h-14 mx-auto mb-4 rounded-full bg-primary flex items-center justify-center group-hover:bg-accent/10 transition-colors">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5">
+              <circle cx="12" cy="12" r="10"/>
+              <polyline points="12 6 12 12 16 14"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-heading font-semibold text-primary mb-2">Consultation / Visit</h3>
+          <p class="text-secondary text-sm">Our experts visit your site or meet virtually to understand your vision and requirements.</p>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="text-center group">
+          <div class="w-14 h-14 mx-auto mb-4 rounded-full bg-primary flex items-center justify-center group-hover:bg-accent/10 transition-colors">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5">
+              <path d="M22 7l-5 5-5-5M10 15l5 5-5 5My=2c-5.52-4-13-4-18.5 0"/>
+            </svg>
+          </div>
+          <h3 class="text-xl font-heading font-semibold text-primary mb-2">Quality Delivery &amp; Follow-up</h3>
+          <p class="text-secondary text-sm">We deliver exceptional results and ensure complete satisfaction with ongoing support.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= INTERACTIVE FAQ ACCORDION ========================= -->
+  <section class="py-24 md:py-32 bg-surface">
+    <div class="max-w-7xl mx-auto px-6">
+      <p class="text-accent text-sm font-medium uppercase tracking-wider mb-8">Frequently Asked Questions</p>
+      
+      <div class="space-y-3">
+        <!-- FAQ 1 -->
+        <div class="accordion-item">
+          <button class="accordion-btn w-full flex items-center justify-between py-4 px-6 rounded-2xl bg-white text-left font-medium text-primary transition-all hover:bg-slate-50">
+            <span>Do you handle full-project execution from concept to completion?</span>
+            <span class="accordion-icon">+</span>
+          </button>
+          <div class="accordion-content hidden py-4 px-6 text-secondary text-sm">
+            Yes, we provide end-to-end project management. From initial design conceptualization and Vastu alignment to final interior styling and 3D visualization, we coordinate every phase to ensure seamless execution and timely delivery.
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="accordion-item">
+          <button class="accordion-btn w-full flex items-center justify-between py-4 px-6 rounded-2xl bg-white text-left font-medium text-primary transition-all hover:bg-slate-50">
+            <span>What is your typical design process timeline?</span>
+            <span class="accordion-icon">+</span>
+          </button>
+          <div class="accordion-content hidden py-4 px-6 text-secondary text-sm">
+            Timelines vary by project scope. A typical residential project takes 3-6 months from concept to completion, including design iterations, Vastu consultation, 3D visualization reviews, and construction documentation.
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="accordion-item">
+          <button class="accordion-btn w-full flex items-center justify-between py-4 px-6 rounded-2xl bg-white text-left font-medium text-primary transition-all hover:bg-slate-50">
+            <span>Can you work with my existing architectural plans?</span>
+            <span class="accordion-icon">+</span>
+          </button>
+          <div class="accordion-content hidden py-4 px-6 text-secondary text-sm">
+            Absolutely. We can integrate with your existing plans, provide modifications for Vastu compliance, optimize space planning, or create updated 3D visualizations based on your current drawings.
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="accordion-item">
+          <button class="accordion-btn w-full flex items-center justify-between py-4 px-6 rounded-2xl bg-white text-left font-medium text-primary transition-all hover:bg-slate-50">
+            <span>Do you provide services across Surat and surrounding areas?</span>
+            <span class="accordion-icon">+</span>
+          </button>
+          <div class="accordion-content hidden py-4 px-6 text-secondary text-sm">
+            Yes, we serve clients across Surat and Gujarat. For clients outside the city, we offer virtual consultations, detailed 3D renderings, and digital coordination throughout the project lifecycle.
+          </div>
+        </div>
+
+        <!-- FAQ 5 -->
+        <div class="accordion-item">
+          <button class="accordion-btn w-full flex items-center justify-between py-4 px-6 rounded-2xl bg-white text-left font-medium text-primary transition-all hover:bg-slate-50">
+            <span>How do I prepare for a Vastu consultation?</span>
+            <span class="accordion-icon">+</span>
+          </button>
+          <div class="accordion-content hidden py-4 px-6 text-secondary text-sm">
+            Share your site plan, floor layout, and birth details of occupants. We analyze the property orientation, room placements, and energy flow to provide personalized Vastu recommendations that balance tradition with modern lifestyle needs.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= FOOTER ========================= -->
+  <footer class="bg-primary text-white">
+    <div class="max-w-7xl mx-auto px-6 py-16 border-t border-slate-200/10">
+      <div class="grid md:grid-cols-2 lg:grid-cols-5 gap-12 mb-12">
+        <!-- Brand -->
+        <div class="lg:col-span-1">
+          <div class="flex items-center gap-3 mb-4">
+            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="6" y="6" width="20" height="20" rx="4"/>
+              <rect x="6" y="22" width="20" height="20" rx="4"/>
+              <path d="M6 12h20M12 6v20"/>
+            </svg>
+            <span class="text-opacity-80 text-sm font-semibold">SAMRUDDHI architect &amp; interior</span>
+          </div>
+          <p class="text-opacity-80 text-sm leading-relaxed">
+            Designing spaces that elevate your lifestyle through thoughtful architecture and interior design.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <nav class="lg:col-span-2">
+          <h4 class="font-medium text-opacity-80 mb-4">Quick Links</h4>
+          <ul class="space-y-2">
+            <li><a href="index.html" class="hover:text-slate-100 transition-colors">Home</a></li>
+            <li><a href="about.html" class="hover:text-slate-100 transition-colors">About</a></li>
+            <li><a href="services.html" class="hover:text-slate-100 transition-colors">Services</a></li>
+            <li><a href="reviews.html" class="hover:text-slate-100 transition-colors">Reviews</a></li>
+            <li><a href="contact.html" class="hover:text-slate-100 transition-colors">Contact</a></li>
+          </ul>
+        </nav>
+
+        <!-- Contact Info -->
+        <div>
+          <h4 class="font-medium text-opacity-80 mb-4">Contact</h4>
+          <address class="space-y-2 text-opacity-80 text-sm">
+            <p>410, Gokulam Arcade, near Rise On Plaza, Sham Nagar, Sarthana Jakat Naka, Nana Varachha, Surat, Gujarat 395013</p>
+            <p>Phone: 090339 77149</p>
+            <p>Mon - Sat: By Appointment</p>
+          </address>
+        </div>
+
+        <!-- Social -->
+        <div>
+          <h4 class="font-medium text-opacity-80 mb-4">Follow</h4>
+          <div class="flex gap-3">
+            <!-- Social links would be populated here -->
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-8 border-t border-slate-200/10 flex flex-col md:flex-row justify-between items-center gap-4">
+        <p class="text-opacity-60 text-sm">2024 SAMRUDDHI architect &amp; interior. All rights reserved.</p>
+        <div class="flex gap-3">
+          <a href="tel:090339 77149" class="hover:text-slate-100 transition-colors text-opacity-60" aria-label="Call us">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2 19.91 19.91 0 0 1 2 4.23a19.79 19.79 0 0 1-3.07 8.66 2 2 0 0 1-2.11 2.12l-1.21 1.21a4.5 4.5 0 0 0 0 6.34 4.5 4.5 0 0 0 6.34 0 4.5 4.5 0 0 0 6.34-6.34l1.21-1.21a2 2 0 0 1 2.12 2.12v3"/>
+            </svg>
+          </a>
+          <a href="https://wa.me/919033977149" target="_blank" rel="noopener noreferrer" class="hover:text-slate-100 transition-colors text-opacity-60" aria-label="WhatsApp">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2 19.91 19.91 0 0 1 2 4.23a19.79 19.79 0 0 1-3.07 8.66 2 2 0 0 1-2.11 2.12l-1.21 1.21a4.5 4.5 0 0 0 0 6.34 4.5 4.5 0 0 0 6.34 0 4.5 4.5 0 0 0 6.34-6.34l1.21-1.21a2 2 0 0 1 2.12 2.12v3"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================= SCRIPTS ========================= -->
+  <script>
+    // Mobile Hamburger Toggle + Slide-down Drawer
+    const hamburger = document.createElement('button');
+    hamburger.className = 'md:hidden w-10 h-10 flex flex-col justify-center gap-2 p-2 rounded-lg hover:bg-slate-50 transition-all';
+    hamburger.innerHTML = `
+      <span class="w-6 h-0.5 bg-primary transition-all duration-300"></span>
+      <span class="w-6 h-0.5 bg-primary transition-all duration-300"></span>
+      <span class="w-6 h-0.5 bg-primary transition-all duration-300"></span>
+    `;
+    hamburger.addEventListener('click', () => {
+      document.getElementById('mobileDrawer').classList.remove('hidden');
+      document.getElementById('mobileDrawer').classList.add('opacity-100');
+      document.getElementById('mobileOverlay').classList.remove('hidden');
+      document.getElementById('mobileOverlay').classList.add('opacity-100');
+    });
+    document.body.appendChild(hamburger);
+
+    const mobileOverlay = document.getElementById('mobileOverlay');
+    mobileOverlay.addEventListener('click', () => {
+      document.getElementById('mobileDrawer').classList.add('hidden');
+      document.getElementById('mobileDrawer').classList.remove('opacity-100');
+      document.getElementById('mobileOverlay').classList.add('hidden');
+      document.getElementById('mobileOverlay').classList.remove('opacity-100');
+    });
+
+    // FAQ Accordion
+    document.querySelectorAll('.accordion-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const content = btn.nextElementSibling;
+        const icon = btn.querySelector('.accordion-icon');
+        const isOpen = content.classList.contains('hidden');
+        
+        // Close all other accordions
+        document.querySelectorAll('.accordion-content').forEach(c => c.classList.add('hidden'));
+        document.querySelectorAll('.accordion-icon').forEach(i => i.textContent = '+');
+        
+        // Toggle current
+        if (isOpen) {
+          content.classList.remove('hidden');
+          icon.textContent = '-';
+        }
+      });
+    });
+
+    // IntersectionObserver Scroll Reveal
+    document.addEventListener('DOMContentLoaded', () => {
+      const revealElements = document.querySelectorAll('.reveal-on-scroll');
+      
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.style.opacity = '1';
+              entry.target.style.transform = 'translateY(0)';
+            }
+          });
+        },
+        {
+          threshold: 0.1,
+          rootMargin: '0px 0px -50px 0px'
+        }
+      );
+
+      revealElements.forEach(el => {
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(20px)';
+        el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+        observer.observe(el);
+      });
+    });
+
+    // Ensure elements visible by default if already in viewport
+    document.addEventListener('load', () => {
+      const elements = document.querySelectorAll('.reveal-on-scroll');
+      elements.forEach(el => {
+        if (el.getBoundingClientRect().top < window.innerHeight) {
+          el.style.opacity = '1';
+          el.style.transform = 'translateY(0)';
+        }
+      });
+    });
+  </script>
+</body>
+</html>

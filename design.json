@@ -1,0 +1,43 @@
+{
+  "niche": "architecture",
+  "tone": "authoritative yet approachable",
+  "tagline": "Designing spaces that elevate your lifestyle",
+  "primary_hex": "#1F2937",
+  "secondary_hex": "#6B7280",
+  "accent_hex": "#F97316",
+  "surface_hex": "#F8FAFC",
+  "ink_hex": "#0F172A",
+  "heading_font": "Fraunces",
+  "body_font": "Plus Jakarta Sans",
+  "border_radius": "rounded-2xl",
+  "shadow_style": "shadow-lg shadow-slate-900/5",
+  "brand_initials": "SA",
+  "services": [
+    {
+      "name": "Residential Design",
+      "short": "Custom home designs tailored to your family's needs.",
+      "benefit": "Spaces that reflect your unique lifestyle and increase property value."
+    },
+    {
+      "name": "Interior Styling",
+      "short": "End-to-end execution of functional and aesthetic interiors.",
+      "benefit": "Seamless coordination from concept to finished living spaces."
+    },
+    {
+      "name": "Vastu Consultation",
+      "short": "Aligning designs with traditional Vastu principles for harmony.",
+      "benefit": "Balanced energy flow and well-being for occupants."
+    },
+    {
+      "name": "3D Visualization",
+      "short": "Photorealistic renderings to visualize your project before construction.",
+      "benefit": "Informed decisions and reduced costly changes during build."
+    },
+    {
+      "name": "Space Planning",
+      "short": "Optimizing layouts for flow, function, and maximum utility.",
+      "benefit": "Smart use of every square foot for enhanced daily living."
+    }
+  ],
+  "business_hours": "Mon - Sat: By Appointment / Call for Hours"
+}
